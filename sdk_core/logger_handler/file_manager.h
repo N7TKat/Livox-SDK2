@@ -25,6 +25,7 @@
 #ifndef LIVOX_FILE_MANAGER_
 #define LIVOX_FILE_MANAGER_
 
+#include <cstdint> //additional for Ubuntu 24.04
 #include <string>
 #include <vector>
 #include <map>

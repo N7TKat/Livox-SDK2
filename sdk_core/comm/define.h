@@ -26,6 +26,7 @@
 #define LIVOX_DEFINE_H_
 
 #include <stdio.h>
+#include <cstdint> //additional for Ubuntu 24.04
 #include <string>
 #include <memory>
 #include <functional>
